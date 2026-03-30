@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Steven 👋
 
-<!--
-**stevenpilgrim22/stevenpilgrim22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+- Computer Engineering student at North Dakota State University (NDSU)
+- Interested in Embedded Systems, Linux, Networking, and HPC systems
+- Hands-on experience with microcontrollers, FPGA design, and system-level projects
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Programming: C++, Python, Java
+- Embedded Systems: ESP32, sensor integration
+- Hardware: PCB design, microcontrollers
+- Systems: Linux (Linux Lite, Mint), basic system administration
+- Networking: VLANs, firewall configuration (OPNsense)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Focus
+- Learning Linux system administration and scripting
+- Building projects for HPC and systems engineering roles
+- Developing a portfolio of real-world engineering projects
+
+## 📂 Projects (in progress)
+- ESP32 Environmental Sensor System
+- Linux System Administration Lab (ThinkPad T420i)
+- Home Network Security with OPNsense
+
+## 📫 Contact
+- Email: steven.pilgrim22@gmail.com
