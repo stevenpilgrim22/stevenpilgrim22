@@ -3,7 +3,7 @@
 ## 🎓 About Me
 - Computer Engineering student at North Dakota State University (NDSU)
 - Interested in Embedded Systems, Linux, Networking, and HPC systems
-- Hands-on experience with microcontrollers, FPGA design, and system-level projects
+- Hands-on experience with microcontrollers, soldering, and system-level projects
 
 ## 🔧 Skills
 - Programming: C++, Python, Java
@@ -20,7 +20,7 @@
 ## 📂 Projects (in progress)
 - ESP32 Environmental Sensor System
 - Linux System Administration Lab (ThinkPad T420i)
-- Home Network Security with OPNsense
+- Home Network Security with OPNsense (ThinkPad T430)
 
 ## 📫 Contact
 - Email: steven.pilgrim22@gmail.com
