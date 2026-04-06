@@ -2,25 +2,34 @@
 
 ## 🎓 About Me
 - Computer Engineering student at North Dakota State University (NDSU)
-- Interested in Embedded Systems, Linux, Networking, and HPC systems
-- Hands-on experience with microcontrollers, soldering, and system-level projects
+- Focused on embedded systems, Linux, networking, and system-level engineering
+- Experienced in designing PCB-based systems, firmware development, and network infrastructure
 
-## 🔧 Skills
-- Programming: C++, Python, Java
-- Embedded Systems: ESP32, sensor integration
-- Hardware: PCB design, microcontrollers
-- Systems: Linux (Linux Lite, Mint), basic system administration
-- Networking: VLANs, firewall configuration (OPNsense)
+## 🔧 Technical Skills
+- Programming: C++, Python, Java, MATLAB  
+- Embedded & Hardware: ESP32, PCB design, sensor integration  
+- Systems: Linux (Mint, Lite), Bash, SSH  
+- Networking: VLANs, firewall configuration (OPNsense)  
+- Tools: Arduino IDE, Fusion 360, Quartus, ModelSim, Git/GitHub  
 
-## 🚀 Current Focus
-- Learning Linux system administration and scripting
-- Building projects for HPC and systems engineering roles
-- Developing a portfolio of real-world engineering projects
+## 🎯 Current Focus
+- Building system-level projects in embedded, Linux, and networking environments  
+- Developing practical experience for HPC and infrastructure-focused roles  
+- Expanding knowledge of system performance, automation, and distributed systems  
 
-## 📂 Projects (in progress)
-- ESP32 Environmental Sensor System
-- Linux System Administration Lab (ThinkPad T420i)
-- Home Network Security with OPNsense (ThinkPad T430)
+## 🚀 Featured Projects
+
+### 🔹 ESP32 Environmental Sensor System
+Custom PCB-based embedded system with RTC-synchronized data logging, LoRa communication, and low-power operation  
+→ https://github.com/stevenpilgrim22/esp32_environmental_sensor  
+
+### 🔹 OPNsense Firewall & Network Segmentation Lab
+Linux-based firewall with VLAN segmentation, DNS filtering, and secure network architecture  
+→ (link when repo is ready)
+
+### 🔹 Linux System Administration Lab
+Hands-on Linux configuration, SSH, package management, and Bash scripting  
+→ (link when repo is ready)
 
 ## 📫 Contact
 - Email: steven.pilgrim22@gmail.com
