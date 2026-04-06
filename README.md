@@ -21,15 +21,12 @@
 
 ### 🔹 ESP32 Environmental Sensor System
 Custom PCB-based embedded system with RTC-synchronized data logging, LoRa communication, and low-power operation  
-→ https://github.com/stevenpilgrim22/esp32_environmental_sensor  
 
 ### 🔹 OPNsense Firewall & Network Segmentation Lab
 Linux-based firewall with VLAN segmentation, DNS filtering, and secure network architecture  
-→ (link when repo is ready)
 
 ### 🔹 Linux System Administration Lab
 Hands-on Linux configuration, SSH, package management, and Bash scripting  
-→ (link when repo is ready)
 
 ## 📫 Contact
 - Email: steven.pilgrim22@gmail.com
